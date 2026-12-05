@@ -38,33 +38,9 @@ export function useAIQuota() {
     staleTime: 60 * 1000, // 1 minute
   });
 
+  // Usage is counted on the server; the browser only refreshes its view.
   const incrementUsage = useMutation({
-    mutationFn: async () => {
-      const { data: { user } } = await supabase.auth.getUser();
-      if (!user) throw new Error('Not authenticated');
-
-      const today = new Date().toISOString().split('T')[0];
-
-      // Upsert usage record
-      const { data, error } = await supabase
-        .from('user_ai_usage')
-        .upsert(
-          {
-            user_id: user.id,
-            date: today,
-            request_count: (usage?.request_count || 0) + 1,
-            updated_at: new Date().toISOString(),
-          },
-          {
-            onConflict: 'user_id,date',
-          }
-        )
-        .select()
-        .single();
-
-      if (error) throw error;
-      return data;
-    },
+    mutationFn: async () => null,
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['ai-usage'] });
     },
@@ -107,21 +83,6 @@ export async function checkAndIncrementAIQuota(userId: string): Promise<boolean>
   if (currentCount >= FREE_DAILY_LIMIT) {
     return false;
   }
-
-  // Increment usage
-  await supabase
-    .from('user_ai_usage')
-    .upsert(
-      {
-        user_id: userId,
-        date: today,
-        request_count: currentCount + 1,
-        updated_at: new Date().toISOString(),
-      },
-      {
-        onConflict: 'user_id,date',
-      }
-    );
 
   return true;
 }
