@@ -199,6 +199,16 @@ serve(async (req) => {
       throw new Error('Missing endpoint parameter');
     }
 
+    // Player profiles and battle logs need a signed-in user or a trusted backend caller.
+    if (endpoint === 'player' || endpoint === 'battles') {
+      const token = (req.headers.get('authorization') || '').replace(/^Bearer /i, '');
+      if (!token) return errorResponse('Unauthorized', 401);
+      if (token !== SUPABASE_SERVICE_ROLE_KEY) {
+        const { data: { user } } = await supabase.auth.getUser(token);
+        if (!user) return errorResponse('Unauthorized', 401);
+      }
+    }
+
     let result;
 
     switch (endpoint) {
