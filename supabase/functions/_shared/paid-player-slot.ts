@@ -14,7 +14,19 @@ export async function requirePaidPlayerSlot(
   options: { allowSoleLink?: boolean } = {},
 ): Promise<Response | null> {
   if (!access.allowed) return errorResponse('Subscription required', 403, { subscription_required: true });
-  if (access.isTrial || access.isAdmin) return null;
+  if (access.isAdmin) return null;
+  if (access.isTrial) {
+    // Trials use paid-plan features, but only for players linked to this account.
+    let query = db.from('player_profiles').select('id').eq('user_id', userId);
+    if (!(playerTag == null && options.allowSoleLink)) {
+      const trialTag = aiPlayerTag(playerTag);
+      if (!trialTag) return errorResponse('A valid player tag is required', 400);
+      query = query.in('player_tag', [trialTag, '#' + trialTag]);
+    }
+    const { data, error } = await query.limit(1).maybeSingle();
+    if (error) return errorResponse('Unable to verify AI profile selection', 503);
+    return data ? null : errorResponse('Linked player required', 403, { player_tag: aiPlayerTag(playerTag) });
+  }
   // Older deck tools sent only cards. Their player is unambiguous only with one
   // linked profile. Never infer a player from the number of enabled slots alone.
   if (playerTag == null && options.allowSoleLink) {

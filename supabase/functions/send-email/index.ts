@@ -68,7 +68,7 @@ Deno.serve(async (req) => {
       return errorResponse('Invalid email format', 400)
     }
 
-    logger.info('Processing email', { type, email, language })
+    logger.info('Processing email', { type, language })
 
     let html: string
     let subject: string

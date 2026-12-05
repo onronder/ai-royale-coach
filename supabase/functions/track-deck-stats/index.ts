@@ -4,6 +4,7 @@ import { handleCors, jsonResponse, errorResponse } from '../_shared/cors.ts';
 import { logger } from '../_shared/logger.ts';
 import { recentStatistics } from '../_shared/recent-statistics.ts';
 import { canonicalTag } from '../_shared/battle-observation.ts';
+import { requireLinkedPlayer } from '../_shared/linked-player.ts';
 
 serve(async (req) => {
   const corsResponse = handleCors(req);
@@ -28,6 +29,8 @@ serve(async (req) => {
     if (authError || !user) {
       return errorResponse('Unauthorized', 401);
     }
+    const notLinked = await requireLinkedPlayer(supabase, user.id, playerTag);
+    if (notLinked) return notLinked;
 
     // Fetch battle log from clash-royale-api function
     logger.info('Fetching battles for player', { playerTag });

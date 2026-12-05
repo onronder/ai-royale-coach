@@ -1,6 +1,7 @@
 import { serve } from 'https://deno.land/std@0.168.0/http/server.ts';
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.81.1';
 import { handleCardSync, type SyncResult } from './handler.ts';
+import { isLinkedPlayer } from '../_shared/linked-player.ts';
 
 const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
 serve(request => handleCardSync(request, {
@@ -15,6 +16,7 @@ serve(request => handleCardSync(request, {
     if (error || !data) throw new Error('Sync state unavailable');
     return data as SyncResult;
   },
+  owns: (user, tag) => isLinkedPlayer(supabase, user, tag),
   player: async tag => {
     const key = Deno.env.get('CLASH_ROYALE_API_KEY');
     if (!key) throw new Error('Game service unavailable');

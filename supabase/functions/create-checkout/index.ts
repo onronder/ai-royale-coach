@@ -77,7 +77,20 @@ serve(async (req) => {
     }
     
     // Default success URL if not provided
-    const finalSuccessUrl = successUrl || `${req.headers.get('origin')}/select-player?subscription=success`;
+    // Payment returns only to this app's own sites, never to a caller-chosen destination.
+    const trustedOrigin = (value: unknown): string | null => {
+      if (typeof value !== 'string') return null;
+      try {
+        const u = new URL(value);
+        const h = u.hostname;
+        const ok = (u.protocol === 'https:' && (h === 'ai-royale.com' || h === 'www.ai-royale.com' ||
+          h.endsWith('.lovable.app') || h.endsWith('.lovableproject.com'))) ||
+          (u.protocol === 'http:' && h === 'localhost');
+        return ok ? u.origin : null;
+      } catch { return null; }
+    };
+    const appOrigin = trustedOrigin(req.headers.get('origin')) ?? 'https://ai-royale.com';
+    const finalSuccessUrl = trustedOrigin(successUrl) ? successUrl as string : `${appOrigin}/select-player?subscription=success`;
 
     logger.info('Creating checkout', { 
       userId: user.id, 
