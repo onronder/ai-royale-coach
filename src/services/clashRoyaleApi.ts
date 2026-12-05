@@ -1,4 +1,5 @@
 import { validateBackendEnvironment } from '@/lib/backendEnvironment';
+import { supabase } from '@/integrations/supabase/client';
 interface CardIconUrls {
   medium: string;
   evolutionMedium?: string;
@@ -126,6 +127,7 @@ class ClashRoyaleApiService {
       method: 'GET',
       headers: {
         'apikey': import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
+        'Authorization': `Bearer ${(await supabase.auth.getSession()).data.session?.access_token ?? ''}`,
         'Content-Type': 'application/json',
       },
     });
