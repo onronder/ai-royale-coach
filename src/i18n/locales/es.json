@@ -270,10 +270,9 @@
     "hero": {
       "title": "Domina la Arena con",
       "titleHighlight": "Estrategia Impulsada por IA",
-      "subtitle": "Tu entrenador personal de Clash Royale impulsado por IA avanzada. Obtén análisis de mazos en tiempo real, información de batallas y sube de rango más rápido.",
+      "subtitle": "Tu entrenador personal de Clash Royale impulsado por IA avanzada. Obtén análisis de mazos, información de batallas y sube de rango más rápido.",
       "cta": "Empieza a Ganar",
       "secondaryCta": "Ver Cómo Funciona",
-      "playerCount": "Únete a jugadores competitivos",
       "selectAccount": "Seleccionar Cuenta",
       "manageAccounts": "Administra hasta 3 cuentas de jugador",
       "enterTag": "Ingresa tu tag de jugador para desbloquear insights de IA",
@@ -351,8 +350,8 @@
         "strategicRecommendationsDesc": "La IA sugiere mejoras basadas en tus datos",
         "counterStrategy": "Generación de Counter-Estrategia",
         "counterStrategyDesc": "Construye mazos diseñados para vencer oponentes específicos",
-        "realtimeTips": "Consejos en Tiempo Real",
-        "realtimeTipsDesc": "Sugerencias contextuales durante el juego"
+        "realtimeTips": "Consejos de batalla",
+        "realtimeTipsDesc": "Sugerencias prácticas basadas en tus batallas recientes"
       }
     },
     "howItWorks": {
@@ -457,9 +456,9 @@
         "adaptation": "Adaptación",
         "adaptationDesc": "Ajustar estrategia durante la partida",
         "masteryTimeline": "Línea de Tiempo de Maestría",
-        "beginnerTimeline": "Espera 2-3 semanas para ser competente con práctica constante.",
-        "intermediateTimeline": "Espera 4-6 semanas para alcanzar nivel competitivo con práctica diaria.",
-        "expertTimeline": "Espera 8-12 semanas de práctica dedicada para dominar todos los enfrentamientos y micro técnicas.",
+        "beginnerTimeline": "Ejemplo: algunos jugadores se sienten cómodos tras unas semanas de práctica regular.",
+        "intermediateTimeline": "Ejemplo: un jugador que practica a diario podría necesitar un mes o más para sentirse competitivo.",
+        "expertTimeline": "Ejemplo: aprender cada enfrentamiento y técnica puede llevar varios meses de práctica dedicada.",
         "difficultyLevels": {
           "beginner": "Principiante",
           "intermediate": "Intermedio",
@@ -871,7 +870,6 @@
     },
     "cta": {
       "title": "¿Listo para Subir?",
-      "subtitle": "Únete a miles de jugadores mejorando con AI Royale",
       "button": "Prueba 3 días"
     },
     "valueHighlights": {
@@ -893,33 +891,6 @@
       }
     },
     "trust": {
-      "stats": {
-        "battles": "50,000+",
-        "battlesLabel": "Batallas Analizadas",
-        "players": "10,000+",
-        "playersLabel": "Jugadores Activos",
-        "countries": "20+",
-        "countriesLabel": "Países",
-        "rating": "4.8",
-        "ratingLabel": "Calificación Promedio"
-      },
-      "testimonials": {
-        "1": {
-          "quote": "¡AI Royale me ayudó a subir 2 arenas en solo una semana! Las sugerencias de mazos son perfectas.",
-          "author": "ClashMaster99",
-          "role": "Jugador Top 1000"
-        },
-        "2": {
-          "quote": "El análisis del coach IA de mis batallas fue revelador. Por fin entendí lo que estaba haciendo mal.",
-          "author": "ArenaKnight",
-          "role": "Líder de Clan"
-        },
-        "3": {
-          "quote": "La mejor herramienta para jugadores serios de Clash Royale. Las predicciones de enfrentamientos son increíblemente precisas.",
-          "author": "ProGamer_TR",
-          "role": "Competidor de Esports"
-        }
-      },
       "badges": {
         "secure": {
           "title": "Seguro y Protegido",
@@ -936,7 +907,7 @@
       }
     },
     "demoTeaser": {
-      "badge": "Vista Previa",
+      "badge": "Demo interactiva",
       "title": "Mira AI Royale en Acción",
       "subtitle": "Previsualiza nuestro análisis IA con mazos de ejemplo antes de registrarte",
       "statsTitle": "Estadísticas de Rendimiento",
@@ -947,7 +918,7 @@
     "demoPage": {
       "badge": "Demo Interactiva",
       "title": "AI Royale en Acción",
-      "subtitle": "Prueba ejemplos en vivo de nuestro análisis de mazos y consejos de coaching. No necesitas cuenta para esta demo.",
+      "subtitle": "Prueba ejemplos interactivos de nuestro análisis de mazos y consejos de coaching. No necesitas cuenta para esta demo.",
       "noAccountNeeded": "Sin cuenta necesaria",
       "getPersonalized": "Obtener Análisis Personalizado",
       "readyBadge": "¿Listo para Empezar?",
@@ -1009,11 +980,11 @@
           },
           "counterDeck": {
             "title": "Constructor de Counter-Deck",
-            "description": "La IA diseña mazos de 8 cartas específicamente para vencer a tus oponentes"
+            "description": "Sugiere mazos de 8 cartas que pueden rendir mejor contra los mazos que sueles enfrentar"
           },
           "personalizedRecs": {
             "title": "Recomendaciones Personalizadas",
-            "description": "Algoritmo de 5 pasos analiza tu estilo de juego para sugerir mazos perfectos"
+            "description": "Analiza tu estilo de juego y tu colección de cartas para sugerir mazos que probar"
           },
           "cardReplacements": {
             "title": "Sugerencias de Reemplazo de Cartas",
@@ -1053,9 +1024,9 @@
             },
             "apiSync": {
               "title": "Sincronización API",
-              "description": "Sincronizamos de forma segura con la API oficial de Clash Royale para obtener tus últimos datos de batalla, colección de cartas y perfil de jugador en tiempo real.",
+              "description": "Sincronizamos de forma segura con la API pública de Clash Royale para obtener tus últimas batallas, tu colección de cartas y tu perfil.",
               "details": [
-                "Actualizaciones en tiempo real",
+                "Actualizaciones de batallas recientes",
                 "Conexión segura",
                 "Sincronización de inventario",
                 "Recuperación del historial"
@@ -1122,7 +1093,6 @@
     "finalCTA": {
       "badge": "Empieza a Ganar Hoy",
       "title": "¿Listo para Desatar Tu Potencial en Clash Royale?",
-      "subtitle": "Únete a miles de jugadores mejorando su juego con coaching impulsado por IA. Obtén insights personalizados desde tu primera batalla.",
       "primaryButton": "Prueba 3 días",
       "secondaryButton": "Probar Demo Primero",
       "trustText": "✓ Demo sin tarjeta ✓ Prueba de 3 días con tu mazo, luego 4,99 USD/mes ✓ Desactiva la renovación cuando quieras"
@@ -1198,7 +1168,7 @@
     "privacyPolicy": "Política de Privacidad",
     "and": "y",
     "lastUpdated": "Última actualización",
-    "supercellDisclaimer": "Este contenido no está afiliado, respaldado, patrocinado ni específicamente aprobado por Supercell y Supercell no es responsable del mismo.",
+    "supercellDisclaimer": "This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.\nEste material no es oficial y no está respaldado por Supercell. Para más información, consulta la Política de contenido de fans de Supercell: www.supercell.com/fan-content-policy.",
     "terms": {
       "companyName": "Fittechs Yazılım Anonim Şirketi",
       "introduction": "Bienvenido a AI Royale. Al usar nuestro servicio, aceptas estos términos. Por favor léelos cuidadosamente.",
@@ -1208,7 +1178,7 @@
       },
       "serviceDescription": {
         "title": "Descripción del Servicio",
-        "content": "AI Royale es una herramienta de análisis independiente impulsada por IA para jugadores de Clash Royale. Proporcionamos análisis de mazos, información de batallas y recomendaciones estratégicas.\n\nTodos los datos del juego se obtienen EXCLUSIVAMENTE a través de la API pública oficial de Clash Royale de Supercell. NO accedemos a ningún sistema interno de Supercell, cuentas de jugadores ni datos privados más allá de lo disponible públicamente a través de la API oficial.\n\nAI Royale es una herramienta creada por fans para ayudar a los jugadores a mejorar su experiencia de juego."
+        "content": "AI Royale es un servicio independiente de coaching con IA que ofrece entrenamiento y orientación a jugadores de Clash Royale. Proporcionamos análisis de mazos, información de batallas y recomendaciones estratégicas.\n\nTodos los datos del juego se obtienen EXCLUSIVAMENTE a través de la API pública oficial de Clash Royale de Supercell. NO accedemos a ningún sistema interno de Supercell, cuentas de jugadores ni datos privados más allá de lo disponible públicamente a través de la API oficial.\n\nAI Royale es una herramienta creada por fans para ayudar a los jugadores a mejorar su experiencia de juego."
       },
       "dataProcessing": {
         "title": "Tratamiento de datos",
@@ -2684,7 +2654,7 @@
         "title": "Qué está Incluido",
         "subtitle": "Desbloquea todo el poder de AI Royale",
         "aiCoach": "Coach de IA Personal",
-        "aiCoachDesc": "Obtén consejos de estrategia en tiempo real adaptados a tu estilo de juego",
+        "aiCoachDesc": "Recibe consejos de estrategia adaptados a tu estilo de juego",
         "deckAnalysis": "Análisis de Mazos Profundo",
         "deckAnalysisDesc": "Optimiza tus mazos con insights potenciados por IA",
         "matchPredictions": "Predicciones de Partidas",
@@ -2778,9 +2748,9 @@
   "oracle": {
     "title": "Preferencias de mazo observadas",
     "subtitle": "Mazos recientes de un jugador conocido; no revela tu próximo rival.",
-    "placeholder": "ej., Gólem, Bruja Nocturna, Rayo...",
+    "placeholder": "Introduce una etiqueta de jugador",
     "scanButton": "Mazo más observado",
-    "scanning": "Analizando enfrentamiento...",
+    "scanning": "Cargando mazos recientes...",
     "result": {
       "title": "Resultado del Enfrentamiento",
       "yourWinChance": "Opinión de IA; no probabilidad calibrada",
@@ -2800,8 +2770,8 @@
     "tryExample": "Probar",
     "pasteClipboard": "Pegar del portapapeles",
     "scan": "Escanear",
-    "threatDetected": "Mazo más observado",
-    "awaitingTarget": "Esperando la etiqueta del rival…",
+    "threatDetected": "Mazo reciente más jugado",
+    "awaitingTarget": "Introduce una etiqueta de jugador",
     "enterTagPrompt": "Mazos recientes de un jugador conocido; no revela tu próximo rival.",
     "targetNotFound": "Rival no encontrado",
     "targetNotFoundDesc": "No se pudieron obtener las batallas de este jugador.",
@@ -3422,7 +3392,7 @@
     "features": {
       "oracle": {
         "title": "El Oráculo",
-        "subtitle": "Predicciones de Partida en Vivo",
+        "subtitle": "Historial de mazos recientes",
         "description": "Escanea el tag de tu oponente y predice su mazo ANTES de que comience la partida.",
         "cta": "Probar El Oráculo"
       },
@@ -3466,14 +3436,14 @@
     "play": "Reproducir",
     "victory": "¡Victoria!",
     "defeat": "Derrota",
-    "youWon": "PARTIDA FICTICIA · ENTRETENIMIENTO · {{proName}}",
-    "youLost": "PARTIDA FICTICIA · ENTRETENIMIENTO · {{proName}}",
+    "youWon": "PARTIDA FICTICIA · ENTRETENIMIENTO · un mazo del Top 10",
+    "youLost": "PARTIDA FICTICIA · ENTRETENIMIENTO · un mazo del Top 10",
     "finalScore": "Puntuación Final",
     "winProbability": "Peso lúdico",
     "playAgain": "Jugar de Nuevo",
     "close": "Cerrar",
-    "iDefeated": "PARTIDA FICTICIA · ENTRETENIMIENTO · {{proName}}",
-    "iLostTo": "PARTIDA FICTICIA · ENTRETENIMIENTO · {{proName}}",
+    "iDefeated": "PARTIDA FICTICIA · ENTRETENIMIENTO · un mazo del Top 10",
+    "iLostTo": "PARTIDA FICTICIA · ENTRETENIMIENTO · un mazo del Top 10",
     "myDeck": "Mi Mazo",
     "upsetAlert": "¡SORPRESA!",
     "shareResult": "Compartir Resultado",
@@ -3483,10 +3453,9 @@
     "aiSimulation": "PARTIDA FICTICIA · ENTRETENIMIENTO",
     "finalHp": "PV Final",
     "subtitle": "Escenario de entretenimiento con eventos aleatorios. No es una partida real, repetición, evaluación ni probabilidad medida.",
-    "liveSubtitle": "Escenario de entretenimiento con eventos aleatorios. No es una partida real, repetición, evaluación ni probabilidad medida.",
+    "liveSubtitle": "Desafía mazos del Top 10 global",
     "selectOpponent": "Selecciona Tu Oponente",
     "globalTop10": "Top 10 Global",
-    "live": "EN VIVO",
     "fight": "¡Luchar!",
     "limitReached": "Límite diario alcanzado",
     "upgradeForUnlimited": "Mejora a Pro para combates ilimitados",
@@ -3496,22 +3465,22 @@
     "step1": "Selecciona un Jugador Pro de la lista de abajo para desafiar.",
     "step2": "Escenario de entretenimiento con eventos aleatorios. No es una partida real, repetición, evaluación ni probabilidad medida.",
     "step3": "¡Mira cómo se desarrolla la batalla y ve si puedes vencer las probabilidades!",
-    "liveStep1": "Selecciona un jugador del ranking Top 10 Global en vivo",
-    "liveStep2": "Obtenemos su mazo actual en tiempo real de los servidores de Supercell",
+    "liveStep1": "Elige un jugador de la clasificación Top 10 global",
+    "liveStep2": "Cargamos su último mazo público",
     "liveStep3": "Escenario de entretenimiento con eventos aleatorios. No es una partida real, repetición, evaluación ni probabilidad medida.",
-    "connecting": "CONECTANDO A SERVIDORES DE SUPERCELL...",
+    "connecting": "Cargando los últimos mazos públicos de los mejores jugadores...",
     "scouting": "ESPIANDO A {{name}}...",
     "ready": "DATOS ADQUIRIDOS",
-    "fallbackToast": "No se pudo obtener el mazo en vivo. Usando datos de simulación.",
+    "fallbackToast": "No se pudo cargar el último mazo. Usando datos de ejemplo.",
     "profileUnavailable": "Perfil del jugador privado o no disponible. Intenta con otro oponente.",
     "leaderboardError": "Error al cargar el ranking",
     "noClan": "Sin Clan",
-    "liveDeck": "EN VIVO",
     "simulatedDeck": "SIM",
     "specialist": "Especialista",
     "hallOfFame": "Salón de la Fama",
-    "fallbackNotice": "Rankings en vivo no disponibles. Mostrando Leyendas de Todos los Tiempos.",
-    "usingSimDeck": "Usando mazo simulado para esta leyenda."
+    "fallbackNotice": "Clasificación actual no disponible. Mostrando Leyendas de todos los tiempos.",
+    "usingSimDeck": "Usando mazo simulado para esta leyenda.",
+    "topDeck": "un mazo del Top 10"
   },
   "proPlayers": {
     "mohamedLight": {

@@ -270,10 +270,9 @@
     "hero": {
       "title": "Dominate the Arena with",
       "titleHighlight": "AI-Powered Strategy",
-      "subtitle": "Your personal Clash Royale coach powered by advanced AI. Get real-time deck analysis, battle insights, and climb the ladder faster.",
+      "subtitle": "Your personal Clash Royale coach powered by advanced AI. Get deck analysis, battle insights, and climb the ladder faster.",
       "cta": "Start Winning Now",
       "secondaryCta": "See How It Works",
-      "playerCount": "Join competitive players",
       "selectAccount": "Select Account",
       "manageAccounts": "Manage up to 3 player accounts",
       "enterTag": "Enter your player tag to unlock AI insights",
@@ -351,8 +350,8 @@
         "strategicRecommendationsDesc": "AI suggests improvements based on your data",
         "counterStrategy": "Counter-Strategy Generation",
         "counterStrategyDesc": "Build decks designed to beat specific opponents",
-        "realtimeTips": "Real-time Tips",
-        "realtimeTipsDesc": "Context-aware suggestions during gameplay"
+        "realtimeTips": "Battle tips",
+        "realtimeTipsDesc": "Practical suggestions based on your recent battles"
       }
     },
     "howItWorks": {
@@ -449,9 +448,9 @@
         "adaptation": "Adaptation",
         "adaptationDesc": "Adjusting strategy mid-match",
         "masteryTimeline": "Mastery Timeline",
-        "beginnerTimeline": "Expect 2-3 weeks to become proficient with consistent practice.",
-        "intermediateTimeline": "Expect 4-6 weeks to reach competitive level with daily practice.",
-        "expertTimeline": "Expect 8-12 weeks of dedicated practice to master all matchups and micro techniques.",
+        "beginnerTimeline": "Example: some players feel comfortable after a few weeks of regular practice.",
+        "intermediateTimeline": "Example: a player practising daily might need around a month or more to feel competitive.",
+        "expertTimeline": "Example: learning every matchup and micro technique can take several months of dedicated practice.",
         "difficultyLevels": {
           "beginner": "Beginner",
           "intermediate": "Intermediate",
@@ -871,7 +870,6 @@
     },
     "cta": {
       "title": "Ready to Climb?",
-      "subtitle": "Join thousands of players improving with AI Royale",
       "button": "Start 3-day trial"
     },
     "valueHighlights": {
@@ -893,33 +891,6 @@
       }
     },
     "trust": {
-      "stats": {
-        "battles": "50,000+",
-        "battlesLabel": "Battles Analyzed",
-        "players": "10,000+",
-        "playersLabel": "Active Players",
-        "countries": "20+",
-        "countriesLabel": "Countries",
-        "rating": "4.8",
-        "ratingLabel": "Average Rating"
-      },
-      "testimonials": {
-        "1": {
-          "quote": "AI Royale helped me climb 2 arenas in just one week! The deck suggestions are spot on.",
-          "author": "ClashMaster99",
-          "role": "Top 1000 Player"
-        },
-        "2": {
-          "quote": "The AI coach's analysis of my battles was eye-opening. I finally understood what I was doing wrong.",
-          "author": "ArenaKnight",
-          "role": "Clan Leader"
-        },
-        "3": {
-          "quote": "Best tool for serious Clash Royale players. The matchup predictions are incredibly accurate.",
-          "author": "ProGamer_TR",
-          "role": "Esports Competitor"
-        }
-      },
       "badges": {
         "secure": {
           "title": "Safe & Secure",
@@ -936,7 +907,7 @@
       }
     },
     "demoTeaser": {
-      "badge": "Live Preview",
+      "badge": "Interactive demo",
       "title": "See AI Royale in Action",
       "subtitle": "Preview our AI analysis with sample decks before signing up",
       "statsTitle": "Performance Stats",
@@ -947,7 +918,7 @@
     "demoPage": {
       "badge": "Interactive Demo",
       "title": "AI Royale In Action",
-      "subtitle": "Try out live examples of our deck analysis and coaching insights. No account needed for this demo.",
+      "subtitle": "Try out interactive examples of our deck analysis and coaching insights. No account needed for this demo.",
       "noAccountNeeded": "No account needed",
       "getPersonalized": "Get Personalized Analysis",
       "readyBadge": "Ready to Start?",
@@ -1010,11 +981,11 @@
           },
           "counterDeck": {
             "title": "Counter-Deck Builder",
-            "description": "AI designs 8-card decks specifically to beat your opponents"
+            "description": "Suggests 8-card decks that may perform better against decks you often face"
           },
           "personalizedRecs": {
             "title": "Personalized Recommendations",
-            "description": "5-step algorithm analyzes your playstyle to suggest perfect decks"
+            "description": "Looks at your playstyle and card collection to suggest decks to try"
           },
           "cardReplacements": {
             "title": "Card Replacement Suggestions",
@@ -1054,9 +1025,9 @@
             },
             "apiSync": {
               "title": "API Sync",
-              "description": "We securely sync with Clash Royale's official API to fetch your latest battle data, card collection, and player profile in real-time.",
+              "description": "We securely sync with Clash Royale's public API to fetch your latest battle data, card collection, and player profile.",
               "details": [
-                "Real-time updates",
+                "Recent battle updates",
                 "Secure connection",
                 "Card inventory sync",
                 "Battle log retrieval"
@@ -1122,7 +1093,6 @@
     "finalCTA": {
       "badge": "Start Winning Today",
       "title": "Ready to Unleash Your Clash Royale Potential?",
-      "subtitle": "Join thousands of players improving their game with AI-powered coaching. Get personalized insights from your very first battle.",
       "primaryButton": "Start 3-day trial",
       "secondaryButton": "Try Demo First",
       "trustText": "✓ Card-free demo ✓ 3-day trial with your deck, then $4.99/month ✓ Turn off renewal anytime"
@@ -1198,7 +1168,7 @@
     "privacyPolicy": "Privacy Policy",
     "and": "and",
     "lastUpdated": "Last updated",
-    "supercellDisclaimer": "This content is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it.",
+    "supercellDisclaimer": "This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.",
     "terms": {
       "companyName": "Fittechs Yazılım Anonim Şirketi",
       "introduction": "Welcome to AI Royale. By using our service, you agree to these terms. Please read them carefully.",
@@ -1208,7 +1178,7 @@
       },
       "serviceDescription": {
         "title": "Service Description",
-        "content": "AI Royale is an independent, third-party AI-powered analytics tool for Clash Royale players. We provide deck analysis, battle insights, and strategic recommendations.\n\nAll game data is obtained EXCLUSIVELY through Supercell's official public Clash Royale API. We do NOT access any internal Supercell systems, player accounts, or private data beyond what is publicly available through the official API.\n\nAI Royale is a fan-made tool created to help players improve their gameplay experience."
+        "content": "AI Royale is an independent AI coaching service that provides training and guidance to Clash Royale players. We provide deck analysis, battle insights, and strategic recommendations.\n\nAll game data is obtained EXCLUSIVELY through Supercell's official public Clash Royale API. We do NOT access any internal Supercell systems, player accounts, or private data beyond what is publicly available through the official API.\n\nAI Royale is a fan-made tool created to help players improve their gameplay experience."
       },
       "dataProcessing": {
         "title": "Data Processing",
@@ -2673,7 +2643,7 @@
         "title": "What's Included",
         "subtitle": "Unlock the full power of AI Royale",
         "aiCoach": "Personal AI Coach",
-        "aiCoachDesc": "Get real-time strategy advice tailored to your playstyle",
+        "aiCoachDesc": "Get strategy advice tailored to your playstyle",
         "deckAnalysis": "Deep Deck Analysis",
         "deckAnalysisDesc": "Optimize your decks with AI-powered insights",
         "matchPredictions": "Match Predictions",
@@ -2767,12 +2737,12 @@
   "oracle": {
     "title": "Observed deck preferences",
     "subtitle": "View a known player’s recent decks; this cannot reveal your next opponent.",
-    "placeholder": "Enter opponent tag...",
+    "placeholder": "Enter a player tag",
     "pasteClipboard": "Paste from clipboard",
     "scan": "Scan",
-    "scanning": "DECRYPTING ENEMY DATA...",
-    "threatDetected": "Most observed deck",
-    "awaitingTarget": "Awaiting Target Coordinates...",
+    "scanning": "Loading recent decks...",
+    "threatDetected": "Most played recent deck",
+    "awaitingTarget": "Enter a player tag",
     "enterTagPrompt": "View a known player’s recent decks; this cannot reveal your next opponent.",
     "targetNotFound": "Target Not Found",
     "targetNotFoundDesc": "Could not retrieve battle data for this player",
@@ -3411,7 +3381,7 @@
     "features": {
       "oracle": {
         "title": "The Oracle",
-        "subtitle": "Live Match Predictions",
+        "subtitle": "Recent deck history",
         "description": "Scan your opponent's tag and predict their deck BEFORE the match begins. Gain the ultimate strategic advantage.",
         "cta": "Try The Oracle"
       },
@@ -3455,14 +3425,14 @@
     "play": "Play",
     "victory": "Victory!",
     "defeat": "Defeat",
-    "youWon": "FICTIONAL MATCH · ENTERTAINMENT · {{proName}}",
-    "youLost": "FICTIONAL MATCH · ENTERTAINMENT · {{proName}}",
+    "youWon": "FICTIONAL MATCH · ENTERTAINMENT · a Top 10 deck",
+    "youLost": "FICTIONAL MATCH · ENTERTAINMENT · a Top 10 deck",
     "finalScore": "Final Score",
     "winProbability": "Entertainment weight",
     "playAgain": "Play Again",
     "close": "Close",
-    "iDefeated": "FICTIONAL MATCH · ENTERTAINMENT · {{proName}}",
-    "iLostTo": "FICTIONAL MATCH · ENTERTAINMENT · {{proName}}",
+    "iDefeated": "FICTIONAL MATCH · ENTERTAINMENT · a Top 10 deck",
+    "iLostTo": "FICTIONAL MATCH · ENTERTAINMENT · a Top 10 deck",
     "myDeck": "My Deck",
     "upsetAlert": "UPSET!",
     "shareResult": "Share Result",
@@ -3472,10 +3442,9 @@
     "aiSimulation": "FICTIONAL MATCH · ENTERTAINMENT",
     "finalHp": "Final HP",
     "subtitle": "Entertainment scenario with random events. This is not a real match, replay, training assessment or measured win probability.",
-    "liveSubtitle": "Entertainment scenario with random events. This is not a real match, replay, training assessment or measured win probability.",
+    "liveSubtitle": "Challenge decks from the Global Top 10",
     "selectOpponent": "Select Your Opponent",
     "globalTop10": "Global Top 10",
-    "live": "LIVE",
     "fight": "Fight!",
     "limitReached": "Daily limit reached",
     "upgradeForUnlimited": "Upgrade to Pro for unlimited matches",
@@ -3485,22 +3454,22 @@
     "step1": "Select a Pro Player from the list below to challenge.",
     "step2": "Entertainment scenario with random events. This is not a real match, replay, training assessment or measured win probability.",
     "step3": "Watch the battle unfold and see if you can beat the odds!",
-    "liveStep1": "Select a player from the live Global Top 10 leaderboard",
-    "liveStep2": "We fetch their current deck in real-time from Supercell servers",
+    "liveStep1": "Select a player from the Global Top 10 leaderboard",
+    "liveStep2": "We load their latest public deck",
     "liveStep3": "Entertainment scenario with random events. This is not a real match, replay, training assessment or measured win probability.",
-    "connecting": "CONNECTING TO SUPERCELL SERVERS...",
+    "connecting": "Loading top players' latest public decks...",
     "scouting": "SCOUTING {{name}}...",
     "ready": "DATA ACQUIRED",
-    "fallbackToast": "Could not fetch live deck. Using simulation data.",
+    "fallbackToast": "Could not load the latest deck. Using sample data.",
     "profileUnavailable": "Player profile private or unavailable. Try another opponent.",
     "leaderboardError": "Failed to load leaderboard",
     "noClan": "No Clan",
-    "liveDeck": "LIVE",
     "simulatedDeck": "SIM",
     "specialist": "Specialist",
     "hallOfFame": "Hall of Fame",
-    "fallbackNotice": "Live rankings unavailable. Showing All-Time Legends.",
-    "usingSimDeck": "Using simulated deck for this legend."
+    "fallbackNotice": "Current rankings unavailable. Showing All-Time Legends.",
+    "usingSimDeck": "Using simulated deck for this legend.",
+    "topDeck": "a Top 10 deck"
   },
   "proPlayers": {
     "mohamedLight": {

@@ -376,7 +376,7 @@ export default function DreamArena() {
               animate={{ opacity: 1, y: 0 }}
               className="text-xl font-mono font-bold text-crimson tracking-wider uppercase"
             >
-              {connectionPhase === 'connecting' && t('dreamArena.connecting', 'CONNECTING TO SUPERCELL SERVERS...')}
+              {connectionPhase === 'connecting' && t('dreamArena.connecting', "Loading top players' latest public decks...")}
               {connectionPhase === 'scouting' && t('dreamArena.scouting', 'SCOUTING {{name}}...', { name: selectedOpponent?.name?.toUpperCase() })}
               {connectionPhase === 'ready' && t('dreamArena.ready', 'DATA ACQUIRED')}
             </motion.p>
@@ -524,12 +524,9 @@ export default function DreamArena() {
               <div>
                 <h1 className="text-3xl font-rajdhani font-bold text-foreground flex items-center gap-2">
                   {t('dreamArena.title')}
-                  <Badge className="bg-crimson/20 text-crimson border-crimson/30">
-                    {t('dreamArena.live', 'LIVE')}
-                  </Badge>
                 </h1>
                 <p className="text-muted-foreground">
-                  {t('dreamArena.liveSubtitle', 'Challenge the Global Top 10 with real-time data')}
+                  {t('dreamArena.liveSubtitle', 'Challenge decks from the Global Top 10')}
                 </p>
               </div>
             </div>
@@ -553,11 +550,11 @@ export default function DreamArena() {
               <div className="mt-3 p-4 rounded-lg bg-muted/20 border border-border/50 space-y-3">
                 <div className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-crimson/20 text-crimson flex items-center justify-center text-sm font-bold shrink-0">1</div>
-                  <p className="text-sm text-muted-foreground">{t('dreamArena.liveStep1', 'Select a player from the live Global Top 10 leaderboard')}</p>
+                  <p className="text-sm text-muted-foreground">{t('dreamArena.liveStep1', 'Select a player from the Global Top 10 leaderboard')}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-crimson/20 text-crimson flex items-center justify-center text-sm font-bold shrink-0">2</div>
-                  <p className="text-sm text-muted-foreground">{t('dreamArena.liveStep2', 'We fetch their current deck in real-time from Supercell servers')}</p>
+                  <p className="text-sm text-muted-foreground">{t('dreamArena.liveStep2', 'We load their latest public deck')}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-crimson/20 text-crimson flex items-center justify-center text-sm font-bold shrink-0">3</div>
@@ -603,16 +600,7 @@ export default function DreamArena() {
                     {showingFallback 
                       ? t('dreamArena.hallOfFame', 'Hall of Fame')
                       : t('dreamArena.globalTop10', 'Global Top 10')}
-                    {!showingFallback && (
-                      <motion.span
-                        animate={{ opacity: [1, 0.5, 1] }}
-                        transition={{ duration: 2, repeat: Infinity }}
-                        className="flex items-center gap-1 ml-2"
-                      >
-                        <span className="w-2 h-2 rounded-full bg-green-500" />
-                        <span className="text-xs text-green-500 font-medium uppercase">{t('dreamArena.live', 'LIVE')}</span>
-                      </motion.span>
-                    )}
+                    
                   </h2>
                   <Button
                     variant="ghost"

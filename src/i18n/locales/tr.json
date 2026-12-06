@@ -270,10 +270,9 @@
     "hero": {
       "title": "Arenayı Domine Et",
       "titleHighlight": "Yapay Zekâ Destekli Strateji",
-      "subtitle": "Gelişmiş yapay zekâ destekli kişisel Clash Royale koçun. Gerçek zamanlı deste analizi, savaş öngörüleri al ve daha hızlı yüksel.",
+      "subtitle": "Gelişmiş yapay zekâ destekli kişisel Clash Royale koçun. Deste analizi, savaş öngörüleri al ve daha hızlı yüksel.",
       "cta": "Kazanmaya Başla",
       "secondaryCta": "Nasıl Çalışır",
-      "playerCount": "Rekabetçi oyunculara katıl",
       "selectAccount": "Hesap Seç",
       "manageAccounts": "3 oyuncu hesabına kadar yönet",
       "enterTag": "Yapay zekâ içgörülerinin kilidini açmak için oyuncu etiketini gir",
@@ -351,8 +350,8 @@
         "strategicRecommendationsDesc": "Yapay zekâ verilerinize dayalı iyileştirmeler önerir",
         "counterStrategy": "Counter-Strateji Oluşturma",
         "counterStrategyDesc": "Belirli rakipleri yenmek için tasarlanmış desteler oluşturun",
-        "realtimeTips": "Gerçek Zamanlı İpuçları",
-        "realtimeTipsDesc": "Oyun sırasında bağlama duyarlı öneriler"
+        "realtimeTips": "Savaş ipuçları",
+        "realtimeTipsDesc": "Son savaşlarına dayalı pratik öneriler"
       }
     },
     "howItWorks": {
@@ -457,9 +456,9 @@
         "adaptation": "Adaptasyon",
         "adaptationDesc": "Maç sırasında strateji ayarlama",
         "masteryTimeline": "Ustalık Zaman Çizelgesi",
-        "beginnerTimeline": "Tutarlı pratikle 2-3 hafta içinde yetkin olmayı bekleyin.",
-        "intermediateTimeline": "Günlük pratikle 4-6 hafta içinde rekabetçi seviyeye ulaşmayı bekleyin.",
-        "expertTimeline": "Tüm eşleşmeleri ve mikro teknikleri ustalaşmak için 8-12 hafta adanmış pratik bekleyin.",
+        "beginnerTimeline": "Örnek: bazı oyuncular birkaç haftalık düzenli pratikten sonra rahat hisseder.",
+        "intermediateTimeline": "Örnek: her gün pratik yapan bir oyuncunun rekabetçi hissetmesi bir ay veya daha fazla sürebilir.",
+        "expertTimeline": "Örnek: tüm eşleşmeleri ve mikro teknikleri öğrenmek aylarca özverili pratik gerektirebilir.",
         "difficultyLevels": {
           "beginner": "Başlangıç",
           "intermediate": "Orta",
@@ -871,7 +870,6 @@
     },
     "cta": {
       "title": "Yükselmeye Hazır Mısın?",
-      "subtitle": "AI Royale ile gelişen binlerce oyuncuya katıl",
       "button": "3 Gün Dene"
     },
     "valueHighlights": {
@@ -893,33 +891,6 @@
       }
     },
     "trust": {
-      "stats": {
-        "battles": "50,000+",
-        "battlesLabel": "Analiz Edilen Savaş",
-        "players": "10,000+",
-        "playersLabel": "Aktif Oyuncu",
-        "countries": "20+",
-        "countriesLabel": "Ülke",
-        "rating": "4.8",
-        "ratingLabel": "Ortalama Puan"
-      },
-      "testimonials": {
-        "1": {
-          "quote": "AI Royale sadece bir haftada 2 arena yükselmeme yardımcı oldu! Deste önerileri tam isabetli.",
-          "author": "ClashMaster99",
-          "role": "Top 1000 Oyuncu"
-        },
-        "2": {
-          "quote": "Yapay zekâ koçunun savaş analizleri gözlerimi açtı. Sonunda ne yanlış yaptığımı anladım.",
-          "author": "ArenaKnight",
-          "role": "Klan Lideri"
-        },
-        "3": {
-          "quote": "Ciddi Clash Royale oyuncuları için en iyi araç. Eşleşme tahminleri inanılmaz derecede doğru.",
-          "author": "ProGamer_TR",
-          "role": "Espor Yarışmacısı"
-        }
-      },
       "badges": {
         "secure": {
           "title": "Güvenli ve Emniyetli",
@@ -936,7 +907,7 @@
       }
     },
     "demoTeaser": {
-      "badge": "Canlı Önizleme",
+      "badge": "Etkileşimli demo",
       "title": "AI Royale'i İş Başında Gör",
       "subtitle": "Kaydolmadan önce örnek destelerle yapay zekâ analizimizi önizle",
       "statsTitle": "Performans İstatistikleri",
@@ -947,7 +918,7 @@
     "demoPage": {
       "badge": "Etkileşimli Demo",
       "title": "AI Royale İş Başında",
-      "subtitle": "Deste analizimizi ve koçluk ipuçlarımızı canlı örneklerle dene. Bu demo için hesap gerekmez.",
+      "subtitle": "Deste analizimizi ve koçluk ipuçlarımızı etkileşimli örneklerle dene. Bu demo için hesap gerekmez.",
       "noAccountNeeded": "Hesap gerekmez",
       "getPersonalized": "Kişiselleştirilmiş Analiz Al",
       "readyBadge": "Başlamaya Hazır Mısın?",
@@ -1009,11 +980,11 @@
           },
           "counterDeck": {
             "title": "Karşı Deste Oluşturucu",
-            "description": "Yapay zekâ rakiplerinizi yenmek için özel 8 kartlık desteler tasarlar"
+            "description": "Sık karşılaştığın destelere karşı daha iyi sonuç verebilecek 8 kartlık desteler önerir"
           },
           "personalizedRecs": {
             "title": "Kişiselleştirilmiş Öneriler",
-            "description": "5 adımlı algoritma mükemmel desteleri önermek için oyun tarzınızı analiz eder"
+            "description": "Oyun tarzına ve kart koleksiyonuna bakarak denenecek desteler önerir"
           },
           "cardReplacements": {
             "title": "Kart Değişim Önerileri",
@@ -1053,9 +1024,9 @@
             },
             "apiSync": {
               "title": "API Senkronizasyonu",
-              "description": "En son savaş verilerinizi, kart koleksiyonunuzu ve oyuncu profilinizi gerçek zamanlı olarak almak için Clash Royale'in resmi API'si ile güvenli bir şekilde senkronize ediyoruz.",
+              "description": "En son savaş verilerini, kart koleksiyonunu ve oyuncu profilini almak için Clash Royale'in herkese açık API'siyle güvenli şekilde eşitleriz.",
               "details": [
-                "Gerçek zamanlı güncellemeler",
+                "Son savaş güncellemeleri",
                 "Güvenli bağlantı",
                 "Envanter senkronizasyonu",
                 "Geçmiş kaydı alma"
@@ -1122,7 +1093,6 @@
     "finalCTA": {
       "badge": "Bugün Kazanmaya Başla",
       "title": "Clash Royale Potansiyelini Serbest Bırakmaya Hazır Mısın?",
-      "subtitle": "Yapay zekâ destekli koçlukla oyunlarını geliştiren binlerce oyuncuya katıl. İlk savaşından itibaren kişiselleştirilmiş içgörüler al.",
       "primaryButton": "3 Gün Dene",
       "secondaryButton": "Önce Demoyu Dene",
       "trustText": "✓ Kartsız demo ✓ Kendi destenle 3 gün dene, ardından 4,99 USD/ay ✓ Yenilemeyi istediğin zaman kapat"
@@ -1198,7 +1168,7 @@
     "privacyPolicy": "Gizlilik Politikası",
     "and": "ve",
     "lastUpdated": "Son güncelleme",
-    "supercellDisclaimer": "Bu içerik Supercell ile bağlantılı değildir, onaylanmamış, desteklenmemiş veya özellikle onaylanmamıştır ve Supercell bundan sorumlu değildir.",
+    "supercellDisclaimer": "This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.\nBu materyal resmî değildir ve Supercell tarafından onaylanmamıştır. Daha fazla bilgi için Supercell'in Hayran İçeriği Politikası'na bakın: www.supercell.com/fan-content-policy.",
     "terms": {
       "companyName": "Fittechs Yazılım Anonim Şirketi",
       "introduction": "AI Royale'e hoş geldiniz. Hizmetimizi kullanarak bu koşulları kabul etmiş olursunuz. Lütfen dikkatlice okuyunuz.",
@@ -1208,7 +1178,7 @@
       },
       "serviceDescription": {
         "title": "Hizmet Açıklaması",
-        "content": "AI Royale, Clash Royale oyuncuları için bağımsız, üçüncü taraf yapay zekâ destekli bir analiz aracıdır. Deste analizi, savaş içgörüleri ve stratejik öneriler sunuyoruz.\n\nTüm oyun verileri YALNIZCA Supercell'in resmi halka açık Clash Royale API'si aracılığıyla elde edilir. Resmi API aracılığıyla kamuya açık olanın ötesinde hiçbir dahili Supercell sistemine, oyuncu hesabına veya özel veriye ERİŞMİYORUZ.\n\nAI Royale, oyuncuların oyun deneyimlerini geliştirmelerine yardımcı olmak için oluşturulmuş bir hayran yapımı araçtır."
+        "content": "AI Royale, Clash Royale oyuncularına eğitim ve rehberlik sağlayan bağımsız bir yapay zekâ koçluk hizmetidir. Deste analizi, savaş içgörüleri ve stratejik öneriler sunuyoruz.\n\nTüm oyun verileri YALNIZCA Supercell'in resmi halka açık Clash Royale API'si aracılığıyla elde edilir. Resmi API aracılığıyla kamuya açık olanın ötesinde hiçbir dahili Supercell sistemine, oyuncu hesabına veya özel veriye ERİŞMİYORUZ.\n\nAI Royale, oyuncuların oyun deneyimlerini geliştirmelerine yardımcı olmak için oluşturulmuş bir hayran yapımı araçtır."
       },
       "dataProcessing": {
         "title": "Veri İşleme",
@@ -2684,7 +2654,7 @@
         "title": "Neler Dahil",
         "subtitle": "AI Royale'in tüm gücünü açın",
         "aiCoach": "Kişisel AI Koç",
-        "aiCoachDesc": "Oyun tarzınıza uyarlanmış gerçek zamanlı strateji tavsiyeleri alın",
+        "aiCoachDesc": "Oyun tarzına göre strateji tavsiyeleri al",
         "deckAnalysis": "Derin Deste Analizi",
         "deckAnalysisDesc": "AI destekli içgörülerle destelerinizi optimize edin",
         "matchPredictions": "Maç Tahminleri",
@@ -2778,12 +2748,12 @@
   "oracle": {
     "title": "Gözlenen deste tercihleri",
     "subtitle": "Bilinen oyuncunun son destelerini gösterir; sıradaki rakibini bilemez.",
-    "placeholder": "Rakip etiketini girin...",
+    "placeholder": "Bir oyuncu etiketi girin",
     "pasteClipboard": "Panodan yapıştır",
     "scan": "Tara",
-    "scanning": "DÜŞMAN VERİLERİ ŞİFRE ÇÖZÜLÜYOR...",
-    "threatDetected": "En çok gözlenen deste",
-    "awaitingTarget": "Hedef Koordinatları Bekleniyor...",
+    "scanning": "Son desteler yükleniyor...",
+    "threatDetected": "Son dönemde en çok oynanan deste",
+    "awaitingTarget": "Bir oyuncu etiketi girin",
     "enterTagPrompt": "Bilinen oyuncunun son destelerini gösterir; sıradaki rakibini bilemez.",
     "targetNotFound": "Hedef Bulunamadı",
     "targetNotFoundDesc": "Bu oyuncu için savaş verileri alınamadı",
@@ -3422,7 +3392,7 @@
     "features": {
       "oracle": {
         "title": "Kahin",
-        "subtitle": "Canlı Maç Tahminleri",
+        "subtitle": "Son deste geçmişi",
         "description": "Rakibinizin etiketini tarayın ve maç başlamadan ÖNCE destesini tahmin edin. Nihai stratejik avantajı elde edin.",
         "cta": "Kahini Dene"
       },
@@ -3466,14 +3436,14 @@
     "play": "Oynat",
     "victory": "Zafer!",
     "defeat": "Yenilgi",
-    "youWon": "KURGUSAL MAÇ · EĞLENCE · {{proName}}",
-    "youLost": "KURGUSAL MAÇ · EĞLENCE · {{proName}}",
+    "youWon": "KURGUSAL MAÇ · EĞLENCE · bir İlk 10 destesi",
+    "youLost": "KURGUSAL MAÇ · EĞLENCE · bir İlk 10 destesi",
     "finalScore": "Final Skor",
     "winProbability": "Eğlence ağırlığı",
     "playAgain": "Tekrar Oyna",
     "close": "Kapat",
-    "iDefeated": "KURGUSAL MAÇ · EĞLENCE · {{proName}}",
-    "iLostTo": "KURGUSAL MAÇ · EĞLENCE · {{proName}}",
+    "iDefeated": "KURGUSAL MAÇ · EĞLENCE · bir İlk 10 destesi",
+    "iLostTo": "KURGUSAL MAÇ · EĞLENCE · bir İlk 10 destesi",
     "myDeck": "Destem",
     "upsetAlert": "SÜRPRİZ!",
     "shareResult": "Sonucu Paylaş",
@@ -3483,10 +3453,9 @@
     "aiSimulation": "KURGUSAL MAÇ · EĞLENCE",
     "finalHp": "Son Can",
     "subtitle": "Rastgele olaylar içeren eğlence senaryosu. Gerçek maç, tekrar, beceri değerlendirmesi veya ölçülmüş kazanma olasılığı değildir.",
-    "liveSubtitle": "Rastgele olaylar içeren eğlence senaryosu. Gerçek maç, tekrar, beceri değerlendirmesi veya ölçülmüş kazanma olasılığı değildir.",
+    "liveSubtitle": "Küresel İlk 10'un destelerine meydan oku",
     "selectOpponent": "Rakibini Seç",
     "globalTop10": "Dünya sıralamasında ilk 10",
-    "live": "CANLI",
     "fight": "Savaş!",
     "limitReached": "Günlük limit doldu",
     "upgradeForUnlimited": "Sınırsız maç için Pro'ya yükseltin",
@@ -3496,22 +3465,22 @@
     "step1": "Meydan okumak için aşağıdaki listeden bir Pro Oyuncu seçin.",
     "step2": "Rastgele olaylar içeren eğlence senaryosu. Gerçek maç, tekrar, beceri değerlendirmesi veya ölçülmüş kazanma olasılığı değildir.",
     "step3": "Savaşı izleyin ve şansı yenip yenemeyeceğinizi görün!",
-    "liveStep1": "Canlı Global Top 10 sıralamasından bir oyuncu seçin",
-    "liveStep2": "Mevcut destelerini Supercell sunucularından gerçek zamanlı olarak alıyoruz",
+    "liveStep1": "Küresel İlk 10 sıralamasından bir oyuncu seç",
+    "liveStep2": "Son herkese açık destesini yükleriz",
     "liveStep3": "Rastgele olaylar içeren eğlence senaryosu. Gerçek maç, tekrar, beceri değerlendirmesi veya ölçülmüş kazanma olasılığı değildir.",
-    "connecting": "SUPERCELL SUNUCULARINA BAĞLANIYOR...",
+    "connecting": "En iyi oyuncuların son herkese açık desteleri yükleniyor...",
     "scouting": "{{name}} KEŞFEDİLİYOR...",
     "ready": "VERİLER ALINDI",
-    "fallbackToast": "Canlı deste alınamadı. Simülasyon verileri kullanılıyor.",
+    "fallbackToast": "Son deste yüklenemedi. Örnek veriler kullanılıyor.",
     "profileUnavailable": "Oyuncu profili gizli veya kullanılamıyor. Başka bir rakip deneyin.",
     "leaderboardError": "Sıralama yüklenemedi",
     "noClan": "Klan Yok",
-    "liveDeck": "CANLI",
     "simulatedDeck": "SİM",
     "specialist": "Uzmanı",
     "hallOfFame": "Şöhret Salonu",
-    "fallbackNotice": "Canlı sıralama mevcut değil. Tüm Zamanların Efsaneleri gösteriliyor.",
-    "usingSimDeck": "Bu efsane için simüle edilmiş deste kullanılıyor."
+    "fallbackNotice": "Güncel sıralama kullanılamıyor. Tüm Zamanların Efsaneleri gösteriliyor.",
+    "usingSimDeck": "Bu efsane için simüle edilmiş deste kullanılıyor.",
+    "topDeck": "bir İlk 10 destesi"
   },
   "proPlayers": {
     "mohamedLight": {

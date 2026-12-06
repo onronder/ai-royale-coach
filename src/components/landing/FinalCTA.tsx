@@ -74,11 +74,6 @@ export function FinalCTA() {
             <span className="text-foreground">{t("landing.finalCTA.title")}</span>
           </h2>
 
-          {/* Subheadline */}
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            {t("landing.finalCTA.subtitle")}
-          </p>
-
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Button

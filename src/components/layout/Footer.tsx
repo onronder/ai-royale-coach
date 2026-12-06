@@ -51,7 +51,7 @@ export function Footer() {
           </p>
           
           {/* Supercell Disclaimer */}
-          <p className="text-xs text-muted-foreground/60 text-center max-w-3xl leading-relaxed">
+          <p className="text-xs text-muted-foreground text-center max-w-3xl leading-relaxed whitespace-pre-line">
             {t("legal.supercellDisclaimer")}
           </p>
         </div>

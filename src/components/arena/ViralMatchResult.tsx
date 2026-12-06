@@ -59,12 +59,12 @@ export const ViralMatchResult: React.FC<ViralMatchResultProps> = ({
         winProbability: simulationResult.winProbability,
         userHp: lastFrame?.userHp ?? 0,
         proHp: lastFrame?.proHp ?? 0,
-        proName: proPlayer.name,
+        proName: t('dreamArena.topDeck'),
         proSpecialty: proPlayer.specialty,
         userDeck: userProfile.deck,
         translations: {
-          iDefeated: t('dreamArena.iDefeated', { proName: proPlayer.name.toUpperCase() }),
-          iLostTo: t('dreamArena.iLostTo', { proName: proPlayer.name }),
+          iDefeated: t('dreamArena.iDefeated'),
+          iLostTo: t('dreamArena.iLostTo'),
           winProbability: t('dreamArena.winProbability'),
           myDeck: t('dreamArena.myDeck'),
           finalHp: t('dreamArena.finalHp'),
@@ -88,8 +88,8 @@ export const ViralMatchResult: React.FC<ViralMatchResultProps> = ({
         await navigator.share({
           title: t('dreamArena.title'),
           text: isVictory
-            ? t('dreamArena.iDefeated', { proName: proPlayer.name })
-            : t('dreamArena.iLostTo', { proName: proPlayer.name }),
+            ? t('dreamArena.iDefeated')
+            : t('dreamArena.iLostTo'),
           files: [file],
         });
       } else {
@@ -146,14 +146,14 @@ export const ViralMatchResult: React.FC<ViralMatchResultProps> = ({
                     {isUpset && <Flame className="w-6 h-6 text-destructive animate-pulse" />}
                   </div>
                   <h2 className="text-2xl sm:text-3xl font-black text-gold tracking-wide" style={{ textShadow: '0 0 20px rgba(255, 215, 0, 0.5)' }}>
-                    {t('dreamArena.iDefeated', { proName: proPlayer.name.toUpperCase() })}
+                    {t('dreamArena.iDefeated')}
                   </h2>
                 </>
               ) : (
                 <>
                   <Swords className="w-8 h-8 text-muted-foreground mx-auto mb-2" />
                   <h2 className="text-2xl sm:text-3xl font-bold text-muted-foreground">
-                    {t('dreamArena.iLostTo', { proName: proPlayer.name })}
+                    {t('dreamArena.iLostTo')}
                   </h2>
                 </>
               )}
