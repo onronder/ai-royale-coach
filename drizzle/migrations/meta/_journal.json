@@ -400,6 +400,20 @@
       "when": 1795651200000,
       "tag": "0056_polar_subscription_event_order",
       "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "7",
+      "when": 1796484177015,
+      "tag": "0057_lock_user_ai_usage_writes",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "7",
+      "when": 1796485106899,
+      "tag": "0058_server_owned_progress_and_tournament_capacity",
+      "breakpoints": true
     }
   ]
 }

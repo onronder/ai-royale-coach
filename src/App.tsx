@@ -1,3 +1,4 @@
+import { SupercellNotice } from "@/components/legal/SupercellNotice";
 import { trackPracticeActivity } from '@/lib/practiceVisit';
 import { restoreAccountLanguage } from '@/i18n/changeLanguage';
 import { SubscriptionUserContext } from '@/hooks/useSubscription';
@@ -120,6 +121,7 @@ const App = () => {
                       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                       <Route path="*" element={<NotFound />} />
                     </Routes>
+                    <SupercellNotice />
                   </Suspense>
                 </BrowserRouter>
               </ErrorBoundary>

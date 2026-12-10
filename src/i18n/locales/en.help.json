@@ -153,7 +153,7 @@
         "intro": "Create custom decks with our visual deck builder:",
         "step1": "Click cards from the card pool to add them to your deck",
         "step2": "Click cards in your deck to remove them",
-        "step3": "Watch the average elixir update in real-time",
+        "step3": "Watch the average elixir update as you add cards",
         "step4": "Click 'AI Analysis' to get strategic insights",
         "step5": "Save your deck with a name and description"
       },
@@ -365,7 +365,7 @@
       },
       "progress": {
         "title": "Global Progress Center",
-        "intro": "See all active background operations (syncing, calculations, analyses) in real-time. Click the activity indicator in the header to view detailed progress."
+        "intro": "See all active background operations (syncing, calculations, analyses) as they run. Click the activity indicator in the header to view detailed progress."
       },
       "comparison": {
         "title": "Account Comparison",

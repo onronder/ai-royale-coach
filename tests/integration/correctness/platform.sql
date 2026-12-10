@@ -237,6 +237,41 @@ CREATE TABLE IF NOT EXISTS public.api_rate_limits (
   created_at timestamp with time zone DEFAULT now(),
   UNIQUE(identifier)
 );
+CREATE TABLE public.user_ai_usage (
+  id uuid NOT NULL DEFAULT gen_random_uuid() PRIMARY KEY,
+  user_id uuid NOT NULL,
+  date date NOT NULL DEFAULT CURRENT_DATE,
+  request_count integer NOT NULL DEFAULT 0,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone NOT NULL DEFAULT now(),
+  UNIQUE(user_id, date)
+);
+CREATE TABLE public.tournaments (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  name TEXT NOT NULL,
+  description TEXT,
+  prize_pool INTEGER NOT NULL DEFAULT 0,
+  entry_fee INTEGER NOT NULL DEFAULT 0,
+  max_participants INTEGER NOT NULL,
+  tournament_type TEXT NOT NULL CHECK (tournament_type IN ('single_elimination', 'double_elimination', 'round_robin')),
+  status TEXT NOT NULL DEFAULT 'registration' CHECK (status IN ('registration', 'in_progress', 'completed', 'cancelled')),
+  start_date TIMESTAMPTZ NOT NULL,
+  end_date TIMESTAMPTZ,
+  created_by UUID REFERENCES auth.users(id) ON DELETE SET NULL,
+  created_at TIMESTAMPTZ DEFAULT now(),
+  updated_at TIMESTAMPTZ DEFAULT now()
+);
+CREATE TABLE public.tournament_registrations (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  tournament_id UUID REFERENCES public.tournaments(id) ON DELETE CASCADE NOT NULL,
+  user_id UUID REFERENCES auth.users(id) ON DELETE CASCADE NOT NULL,
+  player_tag TEXT NOT NULL,
+  player_name TEXT NOT NULL,
+  ranking INTEGER,
+  is_eliminated BOOLEAN DEFAULT false,
+  registered_at TIMESTAMPTZ DEFAULT now(),
+  UNIQUE(tournament_id, user_id)
+);
 CREATE POLICY "Users can manage own player profiles"
   ON public.player_profiles FOR ALL
   USING (auth.uid() = user_id);

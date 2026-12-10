@@ -169,16 +169,6 @@ export function HeroSection({ user }: HeroSectionProps) {
             {t("landing.hero.subtitle")}
           </p>
 
-          {/* Social Proof Badge */}
-          <div className={cn(
-            "flex items-center justify-center gap-3 text-gold transition-all duration-700 delay-300",
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          )}>
-            <Trophy className="h-5 w-5 trophy-shimmer" />
-            <span className="font-rajdhani font-bold text-lg">{t("landing.hero.playerCount")}</span>
-            <Trophy className="h-5 w-5 trophy-shimmer" />
-          </div>
-
           {/* CTA Card with Arena Styling */}
           <div className={cn(
             "transition-all duration-700 delay-400",

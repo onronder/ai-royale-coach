@@ -19,6 +19,14 @@ serve(async (req: Request): Promise<Response> => {
     return new Response(null, { headers: corsHeaders });
   }
 
+  // Internal job only: callers must present the service identity.
+  const bearer = (req.headers.get("authorization") || "").replace(/^Bearer /i, "");
+  if (!bearer || bearer !== Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")) {
+    return new Response(JSON.stringify({ error: "Unauthorized" }), {
+      status: 401, headers: { ...corsHeaders, "Content-Type": "application/json" },
+    });
+  }
+
   const startTime = Date.now();
   console.log("[check-grace-period-expiry] Starting scheduled check");
 
@@ -127,15 +135,15 @@ serve(async (req: Request): Promise<Response> => {
 
           if (!emailResponse.ok) {
             const errorText = await emailResponse.text();
-            console.error(`[check-grace-period-expiry] Failed to send email to ${user.email}:`, errorText);
+            console.error(`[check-grace-period-expiry] Failed to send email for user ${user.id}:`, errorText.slice(0, 200));
             errors.push({ userId: user.id, error: `Email failed: ${errorText}` });
           } else {
-            console.log(`[check-grace-period-expiry] Sent expiry email to ${user.email}`);
+            console.log(`[check-grace-period-expiry] Sent expiry email for user ${user.id}`);
           }
         }
 
         processed.push(user.id);
-        console.log(`[check-grace-period-expiry] Processed user ${user.id} (${user.email})`);
+        console.log(`[check-grace-period-expiry] Processed user ${user.id}`);
       } catch (userError) {
         const errorMessage = userError instanceof Error ? userError.message : String(userError);
         console.error(`[check-grace-period-expiry] Error processing user ${user.id}:`, errorMessage);

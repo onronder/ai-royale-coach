@@ -4,6 +4,7 @@ import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.81.1";
 import { corsHeaders, handleCors, jsonResponse, errorResponse } from "../_shared/cors.ts";
 import { logger } from "../_shared/logger.ts";
+import { requireLinkedPlayer } from '../_shared/linked-player.ts';
 
 serve(async (req) => {
   const corsResp = handleCors(req);
@@ -35,6 +36,8 @@ serve(async (req) => {
   if (authError || !user) {
     return errorResponse('Unauthorized', 401);
   }
+  const notLinked = await requireLinkedPlayer(supabase, user.id, playerTag);
+  if (notLinked) return notLinked;
 
   try {
     const startedAt = new Date().toISOString();

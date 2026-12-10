@@ -15,6 +15,7 @@ export interface SyncDependencies {
   authenticate: (request: Request) => Promise<string | null>;
   rpc: (name: string, args: Record<string, unknown>) => Promise<SyncResult>;
   player: (tag: string) => Promise<unknown>;
+  owns?: (user: string, tag: string) => Promise<boolean | null>;
 }
 export function validCollection(value: unknown, tag: string): boolean {
   if (!value || typeof value !== 'object') return false;
@@ -44,6 +45,11 @@ export async function handleCardSync(request: Request, deps: SyncDependencies): 
   try { body = await request.json(); } catch { return jsonResponse({ success: false, error_code: 'invalid_request' }, 400); }
   const tag = typeof body?.playerTag === 'string' ? body.playerTag.trim().replace(/^#/, '').toUpperCase() : '';
   if (!/^[0289PYLQGRJCUV]{3,15}$/.test(tag)) return jsonResponse({ success: false, error_code: 'invalid_tag' }, 400);
+  if (deps.owns) {
+    const owned = await deps.owns(user, tag).catch(() => null);
+    if (owned === null) return jsonResponse({ success: false, error_code: 'sync_unavailable' }, 503);
+    if (!owned) return jsonResponse({ success: false, error_code: 'player_not_linked' }, 403);
+  }
   let claim: SyncResult;
   try {
     claim = await deps.rpc('claim_card_collection_sync', { p_user: user, p_tag: tag, p_force: body.force === true });

@@ -36,7 +36,8 @@ async function fetchPlayer(playerTag: string, forceRefresh: boolean = false, req
 
   const response = await fetch(url.toString(), {
     headers: {
-      'Authorization': `Bearer ${import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY}`,
+      'Authorization': `Bearer ${(await supabase.auth.getSession()).data.session?.access_token ?? ''}`,
+      'apikey': import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
     },
   });
 

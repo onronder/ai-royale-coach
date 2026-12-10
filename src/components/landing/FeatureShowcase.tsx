@@ -99,7 +99,7 @@ const featureCategories: FeatureCategory[] = [
       { icon: <GraduationCap className="h-5 w-5" />, titleKey: "landing.features.ai.matchCoaching", descKey: "landing.features.ai.matchCoachingDesc" },
       { icon: <Target className="h-5 w-5" />, titleKey: "landing.features.ai.strategicRecommendations", descKey: "landing.features.ai.strategicRecommendationsDesc" },
       { icon: <Shield className="h-5 w-5" />, titleKey: "landing.features.ai.counterStrategy", descKey: "landing.features.ai.counterStrategyDesc" },
-      { icon: <Clock className="h-5 w-5" />, titleKey: "landing.features.ai.realtimeTips", descKey: "landing.features.ai.realtimeTipsDesc" },
+      { icon: <Clock className="h-5 w-5" />, titleKey: "landing.features.ai.battleTips", descKey: "landing.features.ai.battleTipsDesc" },
     ]
   }
 ];

@@ -1,7 +1,7 @@
 {
   "name": "AI Royale Coach",
   "short_name": "AI Coach",
-  "description": "AI-powered Clash Royale coaching with deck analysis and strategic insights",
+  "description": "AI-powered deck analysis and battle coaching for Clash Royale players",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",

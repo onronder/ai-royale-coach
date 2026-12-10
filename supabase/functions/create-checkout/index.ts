@@ -35,7 +35,25 @@ serve(async (req) => {
       return errorResponse('Unauthorized', 401);
     }
 
-    const { successUrl, accountSlots = 1, discountId, recovery } = await req.json();
+    const { successUrl, accountSlots = 1, discountId: requestedDiscount, recovery } = await req.json();
+    // Only pre-apply a discount the customer could also redeem by typing its code at checkout.
+    let discountId: string | undefined;
+    if (requestedDiscount !== undefined && requestedDiscount !== null && requestedDiscount !== '') {
+      if (typeof requestedDiscount !== 'string' || !/^[0-9a-f-]{36}$/i.test(requestedDiscount)) {
+        return errorResponse('Invalid discount', 400);
+      }
+      const found = await fetch(`https://api.polar.sh/v1/discounts/${requestedDiscount}`, {
+        headers: { 'Authorization': `Bearer ${polarAccessToken}` },
+      });
+      const discount = found.ok ? await found.json().catch(() => null) : null;
+      const now = Date.now();
+      const usable = discount && typeof discount.code === 'string' && discount.code.length > 0 &&
+        (!discount.starts_at || new Date(discount.starts_at).getTime() <= now) &&
+        (!discount.ends_at || new Date(discount.ends_at).getTime() > now) &&
+        (!discount.max_redemptions || discount.redemptions_count < discount.max_redemptions);
+      if (!usable) return errorResponse('Invalid discount', 400);
+      discountId = discount.id;
+    }
     const { data: subscription, error: readError } = await supabase.from('user_subscriptions')
       .select('status,polar_customer_id').eq('user_id', user.id).maybeSingle();
     if (readError) return errorResponse('Subscription status unavailable', 503);
@@ -59,7 +77,20 @@ serve(async (req) => {
     }
     
     // Default success URL if not provided
-    const finalSuccessUrl = successUrl || `${req.headers.get('origin')}/select-player?subscription=success`;
+    // Payment returns only to this app's own sites, never to a caller-chosen destination.
+    const trustedOrigin = (value: unknown): string | null => {
+      if (typeof value !== 'string') return null;
+      try {
+        const u = new URL(value);
+        const h = u.hostname;
+        const ok = (u.protocol === 'https:' && (h === 'ai-royale.com' || h === 'www.ai-royale.com' ||
+          h.endsWith('.lovable.app') || h.endsWith('.lovableproject.com'))) ||
+          (u.protocol === 'http:' && h === 'localhost');
+        return ok ? u.origin : null;
+      } catch { return null; }
+    };
+    const appOrigin = trustedOrigin(req.headers.get('origin')) ?? 'https://ai-royale.com';
+    const finalSuccessUrl = trustedOrigin(successUrl) ? successUrl as string : `${appOrigin}/select-player?subscription=success`;
 
     logger.info('Creating checkout', { 
       userId: user.id, 

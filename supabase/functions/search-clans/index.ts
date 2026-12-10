@@ -16,7 +16,17 @@ serve(async (req) => {
       throw new Error('CLASH_ROYALE_API_KEY not configured');
     }
 
+    // Clan search spends the app's game-service key and saves results, so it needs a signed-in user.
+    const token = (req.headers.get('authorization') || '').replace(/^Bearer /i, '');
+    if (!token) return errorResponse('Unauthorized', 401);
+    const authClient = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY);
+    const { data: { user } } = await authClient.auth.getUser(token);
+    if (!user) return errorResponse('Unauthorized', 401);
+
     const { query, type } = await req.json();
+    if (query !== undefined && (typeof query !== 'string' || query.length > 50)) {
+      return errorResponse('Invalid search query', 400);
+    }
     
     // Handle global rankings request
     if (type === 'global_rankings') {
