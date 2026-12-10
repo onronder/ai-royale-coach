@@ -70,6 +70,7 @@ export const ViralMatchResult: React.FC<ViralMatchResultProps> = ({
           finalHp: t('dreamArena.finalHp'),
           upsetAlert: t('dreamArena.upsetAlert'),
           aiSimulation: t('dreamArena.aiSimulation'),
+          disclaimer: t('legal.supercellDisclaimer'),
         },
         scale: 3,
       });

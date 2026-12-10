@@ -350,8 +350,8 @@
         "strategicRecommendationsDesc": "L'IA suggère des améliorations basées sur vos données",
         "counterStrategy": "Génération de Counter-Stratégie",
         "counterStrategyDesc": "Construisez des decks conçus pour battre des adversaires spécifiques",
-        "realtimeTips": "Conseils de combat",
-        "realtimeTipsDesc": "Suggestions pratiques basées sur vos combats récents"
+        "battleTips": "Conseils de combat",
+        "battleTipsDesc": "Suggestions pratiques basées sur vos combats récents"
       }
     },
     "howItWorks": {

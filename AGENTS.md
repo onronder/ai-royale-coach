@@ -31,3 +31,6 @@ For a PR that changes a customer email, record the GitHub merge, production back
 - A free suggestion with provider-verified failure may be resolved only by the service-only `resolve_failed_first_value` RPC with retained evidence. This marks the existing call/task failed, never resets the entitlement or authorizes generation. Unknown/time-out outcomes stay uncertain.
 - Edge functions that spend the game-service key for a user check the tag is linked to that account (`_shared/linked-player.ts`, or `requirePaidPlayerSlot` which also requires linkage for trials); clan search requires sign-in.
 - Achievements, mastery points and daily free-use records are written only by the server; tournament sign-ups are guarded by a trigger for open status and capacity.
+
+## Copy compliance
+- Banned marketing phrases and the Fan Content Policy disclaimer are enforced by tests/copyCompliance.test.ts; pages without the full Footer get the notice from SupercellNotice in App.tsx (update its path list when a page adds Footer).

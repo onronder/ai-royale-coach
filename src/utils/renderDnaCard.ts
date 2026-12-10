@@ -1,3 +1,4 @@
+import { drawDisclaimer, DISCLAIMER_STRIP_HEIGHT } from './drawDisclaimer';
 import type { PlayerDNA } from "@/utils/playerDnaCalculator";
 
 import type { TFunction } from "i18next";
@@ -18,7 +19,7 @@ export async function renderDnaCardToCanvas(options: RenderOptions): Promise<HTM
   const avgScore = `n=${dna.sampleCount}`;
 
   const width = 280 * scale;
-  const height = 400 * scale;
+  const height = (400 + DISCLAIMER_STRIP_HEIGHT) * scale;
 
   const canvas = document.createElement('canvas');
   canvas.width = width;
@@ -210,6 +211,8 @@ export async function renderDnaCardToCanvas(options: RenderOptions): Promise<HTM
   ctx.lineTo(265, 385);
   ctx.lineTo(265, 375);
   ctx.stroke();
+
+  drawDisclaimer(ctx, t('legal.supercellDisclaimer'), 280, 400);
 
   return canvas;
 }

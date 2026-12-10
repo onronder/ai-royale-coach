@@ -350,8 +350,8 @@
         "strategicRecommendationsDesc": "Yapay zekâ verilerinize dayalı iyileştirmeler önerir",
         "counterStrategy": "Counter-Strateji Oluşturma",
         "counterStrategyDesc": "Belirli rakipleri yenmek için tasarlanmış desteler oluşturun",
-        "realtimeTips": "Savaş ipuçları",
-        "realtimeTipsDesc": "Son savaşlarına dayalı pratik öneriler"
+        "battleTips": "Savaş ipuçları",
+        "battleTipsDesc": "Son savaşlarına dayalı pratik öneriler"
       }
     },
     "howItWorks": {

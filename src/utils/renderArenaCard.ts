@@ -1,3 +1,4 @@
+import { drawDisclaimer, DISCLAIMER_STRIP_HEIGHT } from './drawDisclaimer';
 import type { ClashRoyaleCard } from '@/services/clashRoyaleApi';
 
 export interface ArenaCardRenderOptions {
@@ -16,6 +17,7 @@ export interface ArenaCardRenderOptions {
     finalHp: string;
     upsetAlert: string;
     aiSimulation: string;
+    disclaimer: string;
   };
   scale?: number;
 }
@@ -73,7 +75,7 @@ export async function renderArenaCardToCanvas(
   const BASE_WIDTH = 420;
   const BASE_HEIGHT = 720;
   const width = BASE_WIDTH * scale;
-  const height = BASE_HEIGHT * scale;
+  const height = (BASE_HEIGHT + DISCLAIMER_STRIP_HEIGHT) * scale;
 
   const canvas = document.createElement('canvas');
   canvas.width = width;
@@ -344,6 +346,8 @@ export async function renderArenaCardToCanvas(
   ctx.fillStyle = '#9CA3AF';
   ctx.textAlign = 'center';
   ctx.fillText(`👑 ${translations.aiSimulation}`, BASE_WIDTH / 2, footerY + 18);
+
+  drawDisclaimer(ctx, translations.disclaimer, BASE_WIDTH, BASE_HEIGHT);
 
   return canvas;
 }

@@ -350,8 +350,8 @@
         "strategicRecommendationsDesc": "AI suggests improvements based on your data",
         "counterStrategy": "Counter-Strategy Generation",
         "counterStrategyDesc": "Build decks designed to beat specific opponents",
-        "realtimeTips": "Battle tips",
-        "realtimeTipsDesc": "Practical suggestions based on your recent battles"
+        "battleTips": "Battle tips",
+        "battleTipsDesc": "Practical suggestions based on your recent battles"
       }
     },
     "howItWorks": {

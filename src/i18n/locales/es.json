@@ -350,8 +350,8 @@
         "strategicRecommendationsDesc": "La IA sugiere mejoras basadas en tus datos",
         "counterStrategy": "Generación de Counter-Estrategia",
         "counterStrategyDesc": "Construye mazos diseñados para vencer oponentes específicos",
-        "realtimeTips": "Consejos de batalla",
-        "realtimeTipsDesc": "Sugerencias prácticas basadas en tus batallas recientes"
+        "battleTips": "Consejos de batalla",
+        "battleTipsDesc": "Sugerencias prácticas basadas en tus batallas recientes"
       }
     },
     "howItWorks": {
