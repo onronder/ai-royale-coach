@@ -12,6 +12,8 @@ const limiter = legacyFile('20251128000704_6ae5bc6b-eadd-43b0-90c5-38bb6220333c.
 const apiLog = legacyFile('20260108182637_fce125cd-bb4c-4454-97a1-b77c05e0ea6e.sql');
 const schema = legacyFile('20251118105315_06cf775d-5db4-4698-9b03-1749a6b687f4.sql');
 const analysisPolicy = legacyFile('20251128003830_0ccfb725-cc2e-45c4-97ac-02470a31e49b.sql');
+const aiUsage = legacyFile('20251128155525_dd19b3b6-05a9-4a87-8781-d18fbf89d29a.sql');
+const tournaments = legacyFile('20251126154951_ebfe7c50-d957-495f-a98d-2e546fc53a42.sql');
 function definition(source, marker, terminator) {
   const start = source.indexOf(marker);
   const end = source.indexOf(terminator, start);
@@ -27,6 +29,10 @@ const accountPrerequisites = [
   definition(fraud, 'CREATE TABLE IF NOT EXISTS public.fraud_signals', '\n);'),
   definition(fraud, 'CREATE TABLE IF NOT EXISTS public.device_fingerprints', '\n);'),
   definition(limiter, 'CREATE TABLE IF NOT EXISTS public.api_rate_limits', '\n);'),
+  // Tables whose client write rights drizzle 0057/0058 withdraw.
+  definition(aiUsage, 'CREATE TABLE public.user_ai_usage', '\n);'),
+  definition(tournaments, 'CREATE TABLE public.tournaments', '\n);'),
+  definition(tournaments, 'CREATE TABLE public.tournament_registrations', '\n);'),
   definition(schema, 'CREATE POLICY "Users can manage own player profiles"', ';'),
   definition(analysisPolicy, 'CREATE POLICY "Users can view own analyses"', ';'),
   definition(trial, 'CREATE POLICY "Users can claim unclaimed tags"', ';'),
